@@ -15,6 +15,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Miscellaneous Tasks
+- Update runners
+  - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#132](https://github.com/space-code/network-layer/pull/132).
 - Update simulator version in CI
   - Contributed by [@ns-vasilev](https://github.com/ns-vasilev) in Pull Request [#91](https://github.com/space-code/network-layer/pull/91).
 
